@@ -1,2 +1,22 @@
-# ai-project-framework-releases
-An AI-neutral framework for preserving knowledge, maintaining continuity, and advancing meaningful work across initiatives within a single project. This repository provides approved releases, installation packages, documentation, and upgrade guidance.
+# AI Project Framework
+
+An AI-neutral framework for preserving knowledge, maintaining continuity and advancing meaningful work across initiatives within a single project.
+
+This is the official public distribution for approved installation packages, independently verifiable release records and consumer documentation. Private development and acceptance testing are separate; candidate packages are not public releases.
+
+## Version 0.1.18 — historical release
+
+Previously approved for new GitHub-backed projects in ChatGPT and Claude. The original packages and verification records are retained byte-for-byte for historical reference. Their installed verification logic identifies the former private distribution repository, so first-use automatic release discovery does not work against this replacement repository. **Do not use v0.1.18 for a new installation without an independently approved compatible verification record.** Do not bypass verification or silently change an existing project's binding. The next approved release will use this public repository identity.
+
+| Platform | Original package | Original verification record |
+|---|---|---|
+| ChatGPT | [ZIP](releases/v0.1.18/ai-framework-chatgpt-v0.1.18.zip) | [JSON](releases/v0.1.18/ai-framework-chatgpt-v0.1.18.json) |
+| Claude | [ZIP](releases/v0.1.18/ai-framework-claude-v0.1.18.zip) | [JSON](releases/v0.1.18/ai-framework-claude-v0.1.18.json) |
+
+[Original release scope and limitations](releases/v0.1.18/RELEASE.md)
+
+## How it works
+
+The framework keeps project objectives, decisions, requirements, evidence and progress in the user's authorized project storage. It resumes from those records, preserves meaningful work, verifies saves and proposes discretionary consolidation for human approval. One shared lifecycle is used with platform and storage adaptations.
+
+Install only an approved release with its matching external verification record; use the documented setup and recovery route for the selected platform and storage. Installation does not grant access to project data. No automatic upgrade, migration, simultaneous editing or universal connector availability is implied.
