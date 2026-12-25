@@ -1,0 +1,9 @@
+{
+  "archive_sha256": "cc1d5a8b989e98f10eb65c3b253751e46fcd90afece20e3f5edd5b1dd9d8618e",
+  "harness": "chatgpt",
+  "manifest_sha256": "66f25051eea1dce9c7237b39d23157c07752485cc4f071c4130465cee412aa31",
+  "source": "764cec18657e8940c4c68a79d66586bb149ca0f7",
+  "storage": "github",
+  "supported_predecessors": [],
+  "version": "v0.1.18"
+}

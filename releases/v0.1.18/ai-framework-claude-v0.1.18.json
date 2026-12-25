@@ -1,0 +1,9 @@
+{
+  "archive_sha256": "0e7e7c498ed261e777df3d9c46598a1d68e2c06e584b8b69f947134d48218193",
+  "harness": "claude",
+  "manifest_sha256": "f06ce4150c9205c079b0bb2c1570e9216135aa8aafdf3603fd9d45ff5bc65161",
+  "source": "764cec18657e8940c4c68a79d66586bb149ca0f7",
+  "storage": "github",
+  "supported_predecessors": [],
+  "version": "v0.1.18"
+}
