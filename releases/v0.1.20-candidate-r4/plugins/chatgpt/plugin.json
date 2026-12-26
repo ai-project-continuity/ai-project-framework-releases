@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Nathan Lourido"
+  },
+  "description": "Initialize or resume AI Project Framework projects using the existing authorized storage and continuity procedures.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "category": "Productivity",
+        "developerName": "Nathan Lourido",
+        "displayName": "AI Project Framework",
+        "longDescription": "Initialize or resume AI Project Framework projects using the existing authorized storage and continuity procedures.",
+        "shortDescription": "Initialize or resume AI projects",
+        "websiteURL": "https://github.com/ai-project-continuity/ai-project-framework-releases"
+      }
+    }
+  },
+  "homepage": "https://github.com/ai-project-continuity/ai-project-framework-releases",
+  "name": "ai-project-framework",
+  "repository": "https://github.com/ai-project-continuity/ai-project-framework-releases",
+  "version": "0.1.20-candidate-r4"
+}

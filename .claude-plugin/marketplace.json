@@ -5,10 +5,12 @@
   },
   "plugins": [
     {
+      "category": "Productivity",
       "description": "Initialize or resume AI Project Framework projects using the existing authorized storage and continuity procedures.",
+      "displayName": "AI Project Framework",
       "name": "ai-project-framework",
-      "source": "./releases/v0.1.20-candidate-r3/plugins/claude",
-      "version": "0.1.20-candidate-r3"
+      "source": "./releases/v0.1.20-candidate-r4/plugins/claude",
+      "version": "0.1.20-candidate-r4"
     }
   ]
 }

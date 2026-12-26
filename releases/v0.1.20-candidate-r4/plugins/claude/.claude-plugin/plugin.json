@@ -1,0 +1,11 @@
+{
+  "author": {
+    "name": "Nathan Lourido"
+  },
+  "description": "Initialize or resume AI Project Framework projects using the existing authorized storage and continuity procedures.",
+  "displayName": "AI Project Framework",
+  "homepage": "https://github.com/ai-project-continuity/ai-project-framework-releases",
+  "name": "ai-project-framework",
+  "repository": "https://github.com/ai-project-continuity/ai-project-framework-releases",
+  "version": "0.1.20-candidate-r4"
+}
