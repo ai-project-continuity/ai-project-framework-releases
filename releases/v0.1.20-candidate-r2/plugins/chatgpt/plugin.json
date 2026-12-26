@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ai-project-framework",
+  "version": "0.1.20-candidate-r2",
+  "description": "Initialize or resume AI Project Framework projects using the existing authorized storage and continuity procedures."
+}

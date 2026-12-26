@@ -1,0 +1,34 @@
+{
+  "platforms": {
+    "chatgpt": {
+      "plugin_archive": "releases/v0.1.20-candidate-r2/ai-framework-chatgpt-plugin-v0.1.20-candidate-r2.zip",
+      "plugin_archive_sha256": "60c600840f8cf7ce904454269c39dcc3324c8355a59130e7582a6573c73f2c43",
+      "plugin_name": "ai-project-framework",
+      "plugin_path": "releases/v0.1.20-candidate-r2/plugins/chatgpt",
+      "plugin_version": "0.1.20-candidate-r2",
+      "skill_archive_sha256": "fb0c1dfd1d2a057bdbd458d87e245a0f87e5b6b55a68ceb1286a73df38d3acaf",
+      "skill_manifest_sha256": "5aec6b85c990223efd638e438441117e5d5be0481c423c91c529d85d8d1d30f7",
+      "skill_release_record": "releases/v0.1.20-candidate-r2/ai-framework-chatgpt-v0.1.20-candidate-r2.json",
+      "skill_release_record_sha256": "0d8c01706dd57735e7ea262f8b02074d9807445015c2333b9631b05751b61254",
+      "skill_root": "skills/ai-framework-chatgpt",
+      "source": "486b5dccf72462ed5c246bfa35db3432512b2dd9",
+      "verified_operating_files": 21
+    },
+    "claude": {
+      "plugin_archive": "releases/v0.1.20-candidate-r2/ai-framework-claude-plugin-v0.1.20-candidate-r2.zip",
+      "plugin_archive_sha256": "9cf037bb7644f8c24b3c6e562ecbabc16b516b3e70b183f405a4f6cda15c1843",
+      "plugin_name": "ai-project-framework",
+      "plugin_path": "releases/v0.1.20-candidate-r2/plugins/claude",
+      "plugin_version": "0.1.20-candidate-r2",
+      "skill_archive_sha256": "ba5e4459fd9b841ccae25cc74653aa1da5e1b3798380860f5b79674f068c40f2",
+      "skill_manifest_sha256": "3a7ed78c3442958845dbf513c2878f9539ef4985d98a9c3654cdcb43588a836c",
+      "skill_release_record": "releases/v0.1.20-candidate-r2/ai-framework-claude-v0.1.20-candidate-r2.json",
+      "skill_release_record_sha256": "e11df23410ddea157e8eb4fc3cf2073813d40d884a97709532df13a2a5de786c",
+      "skill_root": "skills/ai-project-framework",
+      "source": "486b5dccf72462ed5c246bfa35db3432512b2dd9",
+      "verified_operating_files": 21
+    }
+  },
+  "status": "candidate",
+  "version": "v0.1.20-candidate-r2"
+}

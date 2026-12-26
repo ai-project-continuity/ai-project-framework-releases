@@ -1,0 +1,14 @@
+{
+  "name": "ai-project-framework-candidates",
+  "owner": {
+    "name": "AI Project Continuity"
+  },
+  "plugins": [
+    {
+      "description": "Initialize or resume AI Project Framework projects using the existing authorized storage and continuity procedures.",
+      "name": "ai-project-framework",
+      "source": "./releases/v0.1.20-candidate-r2/plugins/claude",
+      "version": "0.1.20-candidate-r2"
+    }
+  ]
+}

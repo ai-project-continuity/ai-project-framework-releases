@@ -2,7 +2,20 @@
 
 An AI-neutral framework for preserving knowledge, maintaining continuity and advancing meaningful work across initiatives within a single project.
 
-This is the official public distribution for approved installation packages, independently verifiable release records and consumer documentation. Private development and acceptance testing are separate; candidate packages are not public releases.
+This is the official public distribution for approved installation packages, independently verifiable release records and consumer documentation. Private development and acceptance testing are separate; explicitly authorized public candidates are identified separately from stable releases.
+
+## Version 0.1.20-candidate-r2 — public plugin candidate
+
+**Candidate only; not stable.** For ChatGPT/Codex and Claude, each plugin contains the original verified R2 skill. No second standalone skill installation is required. The original skill release records remain the installed verifier's canonical inputs.
+
+| Platform | Plugin package | Verification record |
+|---|---|---|
+| ChatGPT/Codex | [Plugin ZIP](releases/v0.1.20-candidate-r2/ai-framework-chatgpt-plugin-v0.1.20-candidate-r2.zip) | [JSON](releases/v0.1.20-candidate-r2/ai-framework-chatgpt-v0.1.20-candidate-r2.json) |
+| Claude | [Plugin ZIP](releases/v0.1.20-candidate-r2/ai-framework-claude-plugin-v0.1.20-candidate-r2.zip) | [JSON](releases/v0.1.20-candidate-r2/ai-framework-claude-v0.1.20-candidate-r2.json) |
+
+[Candidate release scope and limitations](releases/v0.1.20-candidate-r2/RELEASE.md) · [Plugin-to-skill verification mapping](releases/v0.1.20-candidate-r2/PLUGIN-RECORDS.json)
+
+Codex Cloud delivery of executable bundled scripts into a separately selected virtual environment remains unresolved; publication does not certify cloud execution.
 
 ## Version 0.1.18 — historical release
 

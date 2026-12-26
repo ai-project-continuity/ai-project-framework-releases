@@ -1,0 +1,15 @@
+{
+  "interface": {
+    "displayName": "AI Project Framework Candidates"
+  },
+  "name": "ai-project-framework-candidates",
+  "plugins": [
+    {
+      "name": "ai-project-framework",
+      "source": {
+        "path": "./releases/v0.1.20-candidate-r2/plugins/chatgpt",
+        "source": "local"
+      }
+    }
+  ]
+}
