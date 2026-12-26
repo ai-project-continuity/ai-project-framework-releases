@@ -1,0 +1,34 @@
+{
+  "platforms": {
+    "chatgpt": {
+      "plugin_archive": "releases/v0.1.20-candidate-r3/ai-framework-chatgpt-plugin-v0.1.20-candidate-r3.zip",
+      "plugin_archive_sha256": "4bef29c970834ec5e9a8668073ca93714116815be15fd693e93152382d662636",
+      "plugin_name": "ai-project-framework",
+      "plugin_path": "releases/v0.1.20-candidate-r3/plugins/chatgpt",
+      "plugin_version": "0.1.20-candidate-r3",
+      "skill_archive_sha256": "feb0893a538599a06dafd63c1f92dd06dd71a2e39ba4efce187c2ac7bc415e99",
+      "skill_manifest_sha256": "15a451e01d469e60ef774e789257d133fe4c8ad641b0573ae2d53ce584fa5044",
+      "skill_release_record": "releases/v0.1.20-candidate-r3/ai-framework-chatgpt-v0.1.20-candidate-r3.json",
+      "skill_release_record_sha256": "17adf212c4e5ec4773c7985e1c442742760d50fe8736ffbec39ec43ccd724ca6",
+      "skill_root": "skills/ai-framework-chatgpt",
+      "source": "ffb191b687024eea129473ffcf75ca2ce38fee01",
+      "verified_operating_files": 21
+    },
+    "claude": {
+      "plugin_archive": "releases/v0.1.20-candidate-r3/ai-framework-claude-plugin-v0.1.20-candidate-r3.zip",
+      "plugin_archive_sha256": "69a2e1682dd7078a8f416ac39f0a622a73f26703904f9664fef89af5b583ecc1",
+      "plugin_name": "ai-project-framework",
+      "plugin_path": "releases/v0.1.20-candidate-r3/plugins/claude",
+      "plugin_version": "0.1.20-candidate-r3",
+      "skill_archive_sha256": "0c807f69c2bee36c92a13263013407bc6b42dbafa7ac0fb98407a2fbe7f96071",
+      "skill_manifest_sha256": "19c05dfab1b6461116e40be01e8e679eefe0b72ffb29a9e8d5ee780849672858",
+      "skill_release_record": "releases/v0.1.20-candidate-r3/ai-framework-claude-v0.1.20-candidate-r3.json",
+      "skill_release_record_sha256": "18f4093ba8747fa2a5222fc84bde1ddf3d4c98e5b6fadfd345e9f21d0be208a9",
+      "skill_root": "skills/ai-project-framework",
+      "source": "ffb191b687024eea129473ffcf75ca2ce38fee01",
+      "verified_operating_files": 21
+    }
+  },
+  "status": "candidate",
+  "version": "v0.1.20-candidate-r3"
+}

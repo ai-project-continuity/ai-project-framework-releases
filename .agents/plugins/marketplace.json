@@ -7,7 +7,7 @@
     {
       "name": "ai-project-framework",
       "source": {
-        "path": "./releases/v0.1.20-candidate-r2/plugins/chatgpt",
+        "path": "./releases/v0.1.20-candidate-r3/plugins/chatgpt",
         "source": "local"
       }
     }

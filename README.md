@@ -4,7 +4,20 @@ An AI-neutral framework for preserving knowledge, maintaining continuity and adv
 
 This is the official public distribution for approved installation packages, independently verifiable release records and consumer documentation. Private development and acceptance testing are separate; explicitly authorized public candidates are identified separately from stable releases.
 
-## Version 0.1.20-candidate-r2 — public plugin candidate
+## Version 0.1.20-candidate-r3 — current owner-test plugin candidate
+
+**Candidate only; not stable.** R3 adds cloud-resource verification to the ChatGPT/Codex entry, selected by actual installation metadata. Filesystem verification remains available; Claude retains its filesystem verification. Both plugins reference their own exact R3 release records. No separate skill installation is required.
+
+| Platform | Plugin package | Verification record |
+|---|---|---|
+| ChatGPT/Codex | [Plugin ZIP](releases/v0.1.20-candidate-r3/ai-framework-chatgpt-plugin-v0.1.20-candidate-r3.zip) | [JSON](releases/v0.1.20-candidate-r3/ai-framework-chatgpt-v0.1.20-candidate-r3.json) |
+| Claude | [Plugin ZIP](releases/v0.1.20-candidate-r3/ai-framework-claude-plugin-v0.1.20-candidate-r3.zip) | [JSON](releases/v0.1.20-candidate-r3/ai-framework-claude-v0.1.20-candidate-r3.json) |
+
+[Candidate release scope and limitations](releases/v0.1.20-candidate-r3/RELEASE.md) · [Plugin-to-skill verification mapping](releases/v0.1.20-candidate-r3/PLUGIN-RECORDS.json)
+
+The root platform marketplaces now point to R3. Live cloud verification and initialization are unvalidated and left to the owner; executable bundled script delivery remains a separate unresolved gate.
+
+## Version 0.1.20-candidate-r2 — previous public plugin candidate
 
 **Candidate only; not stable.** For ChatGPT/Codex and Claude, each plugin contains the original verified R2 skill. No second standalone skill installation is required. The original skill release records remain the installed verifier's canonical inputs.
 
