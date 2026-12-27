@@ -19,7 +19,20 @@ For a manually uploaded plugin, update the existing listing in place, not by del
 
 The update option requires the appropriate creator, editor or workspace administrator permissions. If the plugin is managed from GitHub, use the marketplace's source-sync process instead. See OpenAI's [Plugins in ChatGPT — Update a manually uploaded plugin](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt) and [GitHub marketplace import and sync](https://help.openai.com/en/articles/20001504-importing-and-syncing-plugin-marketplaces-from-github). Do not delete or duplicate a plugin just to upgrade it. If the update option is unavailable, check the workspace, permissions and source type before using a different route.
 
-## Version 0.1.20-candidate-r9 — current owner-test plugin candidate
+## Version 0.1.20-candidate-r10 — current owner-test plugin candidate
+
+**Candidate only; not stable.** R10 clarifies participant naming and ongoing routine saving authorization during conversational onboarding on both platforms. Existing bindings, checkpoint procedures, storage adapters and permissions are unchanged.
+
+| Platform | Plugin package | Verification record |
+|---|---|---|
+| ChatGPT/Codex | [Plugin ZIP](releases/v0.1.20-candidate-r10/ai-framework-chatgpt-plugin-v0.1.20-candidate-r10.zip) | [JSON](releases/v0.1.20-candidate-r10/ai-framework-chatgpt-v0.1.20-candidate-r10.json) |
+| Claude | [Plugin ZIP](releases/v0.1.20-candidate-r10/ai-framework-claude-plugin-v0.1.20-candidate-r10.zip) | [JSON](releases/v0.1.20-candidate-r10/ai-framework-claude-v0.1.20-candidate-r10.json) |
+
+[Release notes and limitations](releases/v0.1.20-candidate-r10/RELEASE.md) · [Plugin-to-skill verification mapping](releases/v0.1.20-candidate-r10/PLUGIN-RECORDS.json)
+
+Both candidate marketplace manifests point to R10. Live acceptance is pending owner approval; no stable promotion.
+
+## Version 0.1.20-candidate-r9 — previous owner-test plugin candidate
 
 **Candidate only; not stable.** R9 renames the bundled ChatGPT/Codex skill to `ai-project-framework-initialize-resume` and revises its description for natural initialization and recovery requests. The plugin name and operating procedures are unchanged. Automatic invocation in Codex Cloud remains unverified.
 
@@ -30,7 +43,7 @@ The update option requires the appropriate creator, editor or workspace administ
 
 [Release notes and limitations](releases/v0.1.20-candidate-r9/RELEASE.md) · [Plugin-to-skill verification mapping](releases/v0.1.20-candidate-r9/PLUGIN-RECORDS.json)
 
-Both candidate marketplace manifests point to R9. Owner-led automatic discovery test pending; no stable promotion.
+Both candidate marketplace manifests previously pointed to R9. Owner-led Codex project switching and ordinary recovery passed in practice; Claude native Git initialization passed, with participant-label and routine save authority issues addressed by R10.
 
 ## Version 0.1.20-candidate-r8 — previous owner-test plugin candidate
 
