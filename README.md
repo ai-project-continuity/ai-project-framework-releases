@@ -4,7 +4,20 @@ An AI-neutral framework for preserving knowledge, maintaining continuity and adv
 
 This is the official public distribution for approved installation packages, independently verifiable release records and consumer documentation. Private development and acceptance testing are separate; explicitly authorized public candidates are identified separately from stable releases.
 
-## Version 0.1.20-candidate-r7 — current owner-test plugin candidate
+## Version 0.1.20-candidate-r8 — current owner-test plugin candidate
+
+**Candidate only; not stable.** R8 corrects Codex remote project discovery and conversational setup on both platforms. Explicit branches, runtime trust, format checks and protected saves remain unchanged.
+
+| Platform | Plugin package | Verification record |
+|---|---|---|
+| ChatGPT/Codex | [Plugin ZIP](releases/v0.1.20-candidate-r8/ai-framework-chatgpt-plugin-v0.1.20-candidate-r8.zip) | [JSON](releases/v0.1.20-candidate-r8/ai-framework-chatgpt-v0.1.20-candidate-r8.json) |
+| Claude | [Plugin ZIP](releases/v0.1.20-candidate-r8/ai-framework-claude-plugin-v0.1.20-candidate-r8.zip) | [JSON](releases/v0.1.20-candidate-r8/ai-framework-claude-v0.1.20-candidate-r8.json) |
+
+[Release notes and scenario review](releases/v0.1.20-candidate-r8/RELEASE.md) · [Plugin-to-skill verification mapping](releases/v0.1.20-candidate-r8/PLUGIN-RECORDS.json)
+
+Both candidate marketplace manifests point to R8. Owner-led R8 live validation is pending; no stable promotion.
+
+## Version 0.1.20-candidate-r7 — previous owner-test plugin candidate
 
 **Candidate only; not stable.** R7 includes applicable authorized continuity records in the maintenance save plan and preserves the existing single verified save procedure. No helper, storage adapter, checkpoint trigger, or architecture change.
 
@@ -15,7 +28,7 @@ This is the official public distribution for approved installation packages, ind
 
 [Release notes and limitations](releases/v0.1.20-candidate-r7/RELEASE.md) · [Plugin-to-skill verification mapping](releases/v0.1.20-candidate-r7/PLUGIN-RECORDS.json)
 
-Both candidate marketplace manifests point to R7. Live Claude automatic checkpoint validation is pending; R7 is not stable.
+Both candidate marketplace manifests previously pointed to R7. R7 Claude automatic maintenance checkpointing was observed; Codex Project A initialization saved successfully, but fresh-session resume stopped at branch selection. R8 addresses that issue.
 
 ## Version 0.1.20-candidate-r6 — previous Claude candidate
 
