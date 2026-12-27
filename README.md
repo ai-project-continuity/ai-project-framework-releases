@@ -4,6 +4,21 @@ An AI-neutral framework for preserving knowledge, maintaining continuity and adv
 
 This is the official public distribution for approved installation packages, independently verifiable release records and consumer documentation. Private development and acceptance testing are separate; explicitly authorized public candidates are identified separately from stable releases.
 
+## Install or update the ChatGPT/Codex plugin
+
+Use the platform-specific plugin ZIP from the approved release below. For first-time import, use the ZIP upload available in your permitted workspace. For an existing manually uploaded plugin, follow the in-place update route.
+
+### Updating an existing ChatGPT/Codex plugin
+
+For a manually uploaded plugin, update the existing listing in place, not by deleting and importing another copy.
+
+1. On ChatGPT web, open **Plugins** and select the existing AI Project Framework plugin in the intended workspace.
+2. Open its details (use **Edit** if needed to expose the upload control).
+3. Select **Upload new version** and choose the approved ChatGPT/Codex plugin ZIP.
+4. Reopen the plugin, confirm the intended version, and verify the installed release in a fresh conversation. For a compatible configured project, resume normally; a plugin update does not require creating or reinitializing a project.
+
+The update option requires the appropriate creator, editor or workspace administrator permissions. If the plugin is managed from GitHub, use the marketplace's source-sync process instead. See OpenAI's [Plugins in ChatGPT — Update a manually uploaded plugin](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt) and [GitHub marketplace import and sync](https://help.openai.com/en/articles/20001504-importing-and-syncing-plugin-marketplaces-from-github). Do not delete or duplicate a plugin just to upgrade it. If the update option is unavailable, check the workspace, permissions and source type before using a different route.
+
 ## Version 0.1.20-candidate-r8 — current owner-test plugin candidate
 
 **Candidate only; not stable.** R8 corrects Codex remote project discovery and conversational setup on both platforms. Explicit branches, runtime trust, format checks and protected saves remain unchanged.
