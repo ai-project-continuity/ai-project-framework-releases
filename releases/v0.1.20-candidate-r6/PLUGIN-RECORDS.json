@@ -1,0 +1,20 @@
+{
+  "platforms": {
+    "claude": {
+      "plugin_archive": "releases/v0.1.20-candidate-r6/ai-framework-claude-plugin-v0.1.20-candidate-r6.zip",
+      "plugin_archive_sha256": "5b950070cb75193152030302e247445d8e4c08dfef571cee3d134ea42d36e41c",
+      "plugin_name": "ai-project-framework",
+      "plugin_path": "releases/v0.1.20-candidate-r6/plugins/claude",
+      "plugin_version": "0.1.20-candidate-r6",
+      "skill_archive_sha256": "2e47542d97fb140ff8af74aba7a2d137a4e90ac511e2941025732ff86b439227",
+      "skill_manifest_sha256": "ec011bf794d19baccfa2b74f67e0ea91aa111011dd3fabe436e470e7fef07a50",
+      "skill_release_record": "releases/v0.1.20-candidate-r6/ai-framework-claude-v0.1.20-candidate-r6.json",
+      "skill_release_record_sha256": "2c53dee649fde387eac5f4cb045b7033553b6fc062f2e5727b326075adb4810c",
+      "skill_root": "skills/ai-project-framework",
+      "source": "d3f8ded6a4c9068a34995d5411e9d8865862ff7f",
+      "verified_operating_files": 21
+    }
+  },
+  "status": "candidate",
+  "version": "v0.1.20-candidate-r6"
+}

@@ -4,7 +4,19 @@ An AI-neutral framework for preserving knowledge, maintaining continuity and adv
 
 This is the official public distribution for approved installation packages, independently verifiable release records and consumer documentation. Private development and acceptance testing are separate; explicitly authorized public candidates are identified separately from stable releases.
 
-## Version 0.1.20-candidate-r5 — current owner-test plugin candidate
+## Version 0.1.20-candidate-r6 — current Claude candidate
+
+**Candidate only; not stable.** R6 explicitly requests authorized native Git session access in Claude before falling back to the connector. Common procedures, storage adapters and helper are unchanged. ChatGPT/Codex remains on R5.
+
+| Platform | Plugin package | Verification record |
+|---|---|---|
+| Claude | [Plugin ZIP](releases/v0.1.20-candidate-r6/ai-framework-claude-plugin-v0.1.20-candidate-r6.zip) | [JSON](releases/v0.1.20-candidate-r6/ai-framework-claude-v0.1.20-candidate-r6.json) |
+
+[Release notes and limitations](releases/v0.1.20-candidate-r6/RELEASE.md) · [Plugin-to-skill verification mapping](releases/v0.1.20-candidate-r6/PLUGIN-RECORDS.json)
+
+The Claude marketplace points to R6. Live R6 validation is pending owner approval.
+
+## Version 0.1.20-candidate-r5 — current ChatGPT/Codex candidate; previous Claude candidate
 
 **Candidate only; not stable.** R5 improves Codex destination recognition, native project configuration and verified cloud delivery of the bundled maintenance helper. Both plugin listings have revised descriptions. The common lifecycle, helper source and storage adapters remain unchanged.
 
@@ -15,7 +27,7 @@ This is the official public distribution for approved installation packages, ind
 
 [Release notes and limitations](releases/v0.1.20-candidate-r5/RELEASE.md) · [Plugin-to-skill verification mapping](releases/v0.1.20-candidate-r5/PLUGIN-RECORDS.json)
 
-The root marketplace manifests point to R5. Live R5 testing is pending owner approval.
+The ChatGPT/Codex marketplace remains on R5. R5 owner-led Codex initialization, branch-specific recovery, checkpoint and scoped maintenance/save passed. Claude R5 initialization and read-only recovery passed via the connector; native session registration is the R6 correction.
 
 ## Version 0.1.20-candidate-r4 — previous public plugin candidate
 
