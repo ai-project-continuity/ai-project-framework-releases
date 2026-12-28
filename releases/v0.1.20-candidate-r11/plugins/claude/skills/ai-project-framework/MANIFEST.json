@@ -1,0 +1,95 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 5248,
+      "sha256": "28b386bab8c318b9b08ac6fbd2c8e7c6bf1dd97339bc750899912fabf46434b7"
+    },
+    "SKILL.md": {
+      "bytes": 23237,
+      "sha256": "f47342398e01833297b079c8866327333970d81e8c0ead42f45522485ac4d9fd"
+    },
+    "references/m365-storage.md": {
+      "bytes": 10591,
+      "sha256": "9b97b7109145b4418a4aba456f45141e182a913e218b6a823db58b85d52799fa"
+    },
+    "references/project-instructions.md": {
+      "bytes": 2597,
+      "sha256": "a68b56ed13ba83e167f67b5ee1cf7bd5299b71cc51737ab651f5ae8d3a8c53ee"
+    },
+    "references/runtime/COLLABORATION.md": {
+      "bytes": 6645,
+      "sha256": "81b34030da060c54fef2eeac48b9e79d7233b9a7e357b964f6990345d030d4b8"
+    },
+    "references/runtime/OPERATING.md": {
+      "bytes": 23175,
+      "sha256": "a823a8d9b1024b685f3d0d69381074c8914d9466a390a8ecfdeb25f43331d0f4"
+    },
+    "references/runtime/skills/checkpoint/PROCEDURE.md": {
+      "bytes": 11153,
+      "sha256": "19df9e35cc166ad9294c70af33d28efbd4cf4006730a60ed408ef32b052b609e"
+    },
+    "references/runtime/skills/initialize/PROCEDURE.md": {
+      "bytes": 3707,
+      "sha256": "8f6996d3e64f21875571a7ff683e180fd8caefe77cf8a67410c8dfd99f0060a0"
+    },
+    "references/runtime/skills/maintain/PROCEDURE.md": {
+      "bytes": 10439,
+      "sha256": "137b654d8a257641c208d7a6848287f4993718a1f66bb69595efcbcd12cd2175"
+    },
+    "references/runtime/skills/promote/PROCEDURE.md": {
+      "bytes": 631,
+      "sha256": "7c91c0c5b5d85bd5dc385e503ecf2f4c4ec62901e0e32d3044a3a86ac9c889f1"
+    },
+    "references/runtime/skills/resume/PROCEDURE.md": {
+      "bytes": 6068,
+      "sha256": "f5af44a17f082a727a2bb3644caa5d49b7068a0de44fcf7f59174b46bd3aa156"
+    },
+    "references/runtime/skills/setup/PROCEDURE.md": {
+      "bytes": 11651,
+      "sha256": "118b3dfb0b0c269f1bf4bb96ae814fc41b783a5950b4a55da2bda1afd174cedd"
+    },
+    "references/runtime/skills/start/PROCEDURE.md": {
+      "bytes": 6755,
+      "sha256": "b66a4ac719faeba1e5fad8ac3ea2b923f125c25553e67c094666d6b28a867901"
+    },
+    "references/runtime/template/AGENTS.md": {
+      "bytes": 4879,
+      "sha256": "d0bb0e95bce3f54eb1d8cc7e8b76f07cc43c08049a9e65a21ffbfd21f63155b0"
+    },
+    "references/runtime/template/DECISIONS.md": {
+      "bytes": 281,
+      "sha256": "27fb385133f187908305393a7b721f5bc99d98d4403a7a3f190dbc604c21fb45"
+    },
+    "references/runtime/template/PROJECT.md": {
+      "bytes": 676,
+      "sha256": "001ee3b451cd162993eb87f6f33eeeddbb7f43a5aba92c4916868e571bcea12f"
+    },
+    "references/runtime/template/REQUIREMENTS.md": {
+      "bytes": 292,
+      "sha256": "863481636ba623909683a1e4f15098308807964aedb492be4b04bdcec5a914dc"
+    },
+    "references/runtime/template/STATE.md": {
+      "bytes": 297,
+      "sha256": "97b712630699a4329c6a593dc98e16810497d1d4308cdfd87028acbb8010612d"
+    },
+    "references/runtime/template/binding-template.json": {
+      "bytes": 183,
+      "sha256": "cbac3651c38a9bf51706f1fca24c33261c73b27abc279aabc6095a1f932a4c1f"
+    },
+    "references/storage.md": {
+      "bytes": 11677,
+      "sha256": "f006b4f503b73fc36e7a43c2f082bad84966867647dca224a6eb9f510b80c83c"
+    },
+    "scripts/maintenance_inventory.py": {
+      "bytes": 19627,
+      "sha256": "0041ac575ca7e37d47ad46e72ab2850df6902644928f64ab35a7efadba4b1385"
+    }
+  },
+  "harness": "claude",
+  "source": "49ef57bc791323c2bd2fadbacbfe042f970dfbcc",
+  "storage": "github-m365",
+  "supported_project_format_versions": [
+    1
+  ],
+  "version": "v0.1.20-candidate-r11"
+}
