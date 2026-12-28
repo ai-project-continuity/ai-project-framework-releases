@@ -1,0 +1,12 @@
+{
+  "archive_sha256": "a08f45f7a8641be460e55b48636137e2ae499103699f34533c9721fc055b2e1b",
+  "harness": "claude",
+  "manifest_sha256": "8f46fd3d73986e24588bb76561dc1183e2203b7fb62c1c312f048120c8cbef72",
+  "source": "5db01e3ab8bd97b812da033912571b04fcfa1a52",
+  "storage": "github-m365",
+  "supported_predecessors": [],
+  "supported_project_format_versions": [
+    1
+  ],
+  "version": "v0.1.20-candidate-r16"
+}

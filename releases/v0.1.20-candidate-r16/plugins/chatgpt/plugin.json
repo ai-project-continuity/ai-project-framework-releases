@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Nathan Lourido"
+  },
+  "description": "Turn disconnected AI conversations into continuous, organized project work.\n\nThe AI Project Framework preserves your objectives, requirements, decisions, research, and progress in your own project storage. Resume where you left off without relying on conversation history or repeatedly explaining your project.\n\nDesigned for technical, business, and research initiatives across AI platforms, the framework keeps your knowledge portable, your decisions traceable, and you in control.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "category": "Productivity",
+        "developerName": "Nathan Lourido",
+        "displayName": "AI Project Framework",
+        "longDescription": "Turn disconnected AI conversations into continuous, organized project work.\n\nThe AI Project Framework preserves your objectives, requirements, decisions, research, and progress in your own project storage. Resume where you left off without relying on conversation history or repeatedly explaining your project.\n\nDesigned for technical, business, and research initiatives across AI platforms, the framework keeps your knowledge portable, your decisions traceable, and you in control.",
+        "shortDescription": "Keep your AI projects moving without losing context between conversations.",
+        "websiteURL": "https://github.com/ai-project-continuity/ai-project-framework-releases"
+      }
+    }
+  },
+  "homepage": "https://github.com/ai-project-continuity/ai-project-framework-releases",
+  "name": "ai-project-framework",
+  "repository": "https://github.com/ai-project-continuity/ai-project-framework-releases",
+  "version": "0.1.20-candidate-r16"
+}
