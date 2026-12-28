@@ -1,0 +1,20 @@
+{
+  "platforms": {
+    "chatgpt": {
+      "plugin_archive": "releases/v0.1.20-candidate-r15/ai-framework-chatgpt-plugin-v0.1.20-candidate-r15.zip",
+      "plugin_archive_sha256": "bbe7e4232eac524e2fa922e1e9914868198dae031c5e1f9045d69d65d853e8dc",
+      "plugin_name": "ai-project-framework",
+      "plugin_path": "releases/v0.1.20-candidate-r15/plugins/chatgpt",
+      "plugin_version": "0.1.20-candidate-r15",
+      "skill_archive_sha256": "3a94595e96d48a8c0d62fd24ac66607a9da463cb3b8c5b6793fc5f8144e08cf2",
+      "skill_manifest_sha256": "6c3fae8b092c4d294a13237bdd7d9610bc0f46062b6df1dce905366004fba834",
+      "skill_release_record": "releases/v0.1.20-candidate-r15/ai-framework-chatgpt-v0.1.20-candidate-r15.json",
+      "skill_release_record_sha256": "8f291e52caf2cacf9f8b28e7e10200f99fe7e3b48cbcca0a98915f79e409c3f6",
+      "skill_root": "skills/ai-project-framework-initialize-resume",
+      "source": "3fa8527daf757130b742fc1e2ffbf5f63e8daf43",
+      "verified_operating_files": 21
+    }
+  },
+  "status": "candidate",
+  "version": "v0.1.20-candidate-r15"
+}
