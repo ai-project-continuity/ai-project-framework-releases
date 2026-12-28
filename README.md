@@ -19,7 +19,19 @@ For a manually uploaded plugin, update the existing listing in place, not by del
 
 The update option requires the appropriate creator, editor or workspace administrator permissions. If the plugin is managed from GitHub, use the marketplace's source-sync process instead. See OpenAI's [Plugins in ChatGPT — Update a manually uploaded plugin](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt) and [GitHub marketplace import and sync](https://help.openai.com/en/articles/20001504-importing-and-syncing-plugin-marketplaces-from-github). Do not delete or duplicate a plugin just to upgrade it. If the update option is unavailable, check the workspace, permissions and source type before using a different route.
 
-## Version 0.1.20-candidate-r12 — current Claude owner-test plugin candidate
+## Version 0.1.20-candidate-r13 — current Claude owner-test plugin candidate
+
+**Candidate only; not stable.** R13 adds a permitted read-only exact GitHub repository search fallback for Claude release identity discovery. Repository identity and all independent release and package verification checks remain required. Common procedures and format unchanged; ChatGPT/Codex stays on R11.
+
+| Platform | Plugin package | Verification record |
+|---|---|---|
+| Claude | [Plugin ZIP](releases/v0.1.20-candidate-r13/ai-framework-claude-plugin-v0.1.20-candidate-r13.zip) | [JSON](releases/v0.1.20-candidate-r13/ai-framework-claude-v0.1.20-candidate-r13.json) |
+
+[Release notes and limitations](releases/v0.1.20-candidate-r13/RELEASE.md) · [Plugin-to-skill verification mapping](releases/v0.1.20-candidate-r13/PLUGIN-RECORDS.json)
+
+Claude marketplace points to R13. Live R13 resume validation is pending; no stable promotion.
+
+## Version 0.1.20-candidate-r12 — previous Claude owner-test plugin candidate
 
 **Candidate only; not stable.** R12 removes the redundant settings-block request in Claude Code when the verified repository's native configuration already establishes the project. Ordinary Claude Projects keep their existing settings procedure. Common procedures and project format are unchanged; ChatGPT/Codex stays on R11.
 
@@ -29,7 +41,7 @@ The update option requires the appropriate creator, editor or workspace administ
 
 [Release notes and limitations](releases/v0.1.20-candidate-r12/RELEASE.md) · [Plugin-to-skill verification mapping](releases/v0.1.20-candidate-r12/PLUGIN-RECORDS.json)
 
-The Claude candidate marketplace points to R12. Live R12 acceptance is pending; no stable promotion.
+R12 ordinary Claude Projects and Code A/B initialization, automatic saving and fresh recovery passed. A numeric release repository-ID lookup gap was diagnosed; R13 addresses the retrieval method.
 
 ## Version 0.1.20-candidate-r11 — current ChatGPT/Codex and previous Claude owner-test candidate
 
