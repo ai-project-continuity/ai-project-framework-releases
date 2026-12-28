@@ -30,7 +30,20 @@ For ChatGPT Projects, create a private (unshared) project and choose **Default m
 
 See OpenAI's [Projects in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) and [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes). This configuration requirement applies to ChatGPT Projects, not Codex environments or Claude Projects.
 
-## Version 0.1.20-candidate-r16 — current ChatGPT/Codex and Claude owner-test plugin candidate
+## Version 0.1.20-candidate-r17 — current ChatGPT/Codex and Claude owner-test plugin candidate
+
+**Candidate only; not stable.** R17 makes continuing routine saving approval explicitly cover the owner and authorized project collaborators when approved, and generates the exact project instructions using a verified five-field template renderer. Native Codex/Claude Code configuration, existing project authority, storage adapters and format 1 remain unchanged.
+
+| Platform | Plugin package | Verification record |
+|---|---|---|
+| ChatGPT/Codex | [Plugin ZIP](releases/v0.1.20-candidate-r17/ai-framework-chatgpt-plugin-v0.1.20-candidate-r17.zip) | [JSON](releases/v0.1.20-candidate-r17/ai-framework-chatgpt-v0.1.20-candidate-r17.json) |
+| Claude | [Plugin ZIP](releases/v0.1.20-candidate-r17/ai-framework-claude-plugin-v0.1.20-candidate-r17.zip) | [JSON](releases/v0.1.20-candidate-r17/ai-framework-claude-v0.1.20-candidate-r17.json) |
+
+[Release notes and limitations](releases/v0.1.20-candidate-r17/RELEASE.md) · [Plugin-to-skill verification mapping](releases/v0.1.20-candidate-r17/PLUGIN-RECORDS.json)
+
+Both marketplaces point to R17. Live R17 acceptance remains pending; no stable promotion.
+
+## Version 0.1.20-candidate-r16 — previous ChatGPT/Codex and Claude owner-test plugin candidate
 
 **Candidate only; not stable.** R16 clarifies neutral project-specific identity confirmation during adoption of an existing project, in the shared setup procedure. Confirmed identity, scope and routine saving authority are unchanged; both R15 ChatGPT corrections are retained.
 
@@ -41,7 +54,7 @@ See OpenAI's [Projects in ChatGPT](https://help.openai.com/en/articles/10169521-
 
 [Release notes and limitations](releases/v0.1.20-candidate-r16/RELEASE.md) · [Plugin-to-skill verification mapping](releases/v0.1.20-candidate-r16/PLUGIN-RECORDS.json)
 
-Both marketplaces point to R16. Live R16 acceptance is pending; no stable promotion.
+R16 Claude Projects/Code initialization, ordinary saves and fresh resume passed. ChatGPT collaborator recovery and persistence worked, but original settings generation and inferred collaborator saving coverage require correction in R17.
 
 ## Version 0.1.20-candidate-r15 — previous ChatGPT/Codex owner-test plugin candidate
 

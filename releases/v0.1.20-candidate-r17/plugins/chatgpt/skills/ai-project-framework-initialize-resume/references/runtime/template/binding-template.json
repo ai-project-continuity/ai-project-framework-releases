@@ -1,0 +1,6 @@
+{
+  "project_format_version": 1,
+  "framework": {"source": "OWNER_CONFIGURE_TRUSTED_SOURCE", "mode": "stable", "ref": "stable"},
+  "shared_skills": null,
+  "shared_knowledge": null
+}
