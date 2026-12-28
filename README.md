@@ -19,6 +19,17 @@ For a manually uploaded plugin, update the existing listing in place, not by del
 
 The update option requires the appropriate creator, editor or workspace administrator permissions. If the plugin is managed from GitHub, use the marketplace's source-sync process instead. See OpenAI's [Plugins in ChatGPT — Update a manually uploaded plugin](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt) and [GitHub marketplace import and sync](https://help.openai.com/en/articles/20001504-importing-and-syncing-plugin-marketplaces-from-github). Do not delete or duplicate a plugin just to upgrade it. If the update option is unavailable, check the workspace, permissions and source type before using a different route.
 
+## Set up and configure a ChatGPT Project
+
+For ChatGPT Projects, create a private (unshared) project and choose **Default memory** when creating it. If an existing unshared project uses project-only memory, open its project settings and select Default memory where that option is available. Keep account-level memory settings unchanged.
+
+- **Project-only memory is not a supported configuration** for the framework in ChatGPT Projects. OpenAI documents restrictions on Work capabilities in that mode; the required installation-verification capabilities were unavailable in the tested project-only configuration.
+- **Shared ChatGPT Projects are not supported.** Sharing a ChatGPT Project sets it to project-only memory. Shared ChatGPT Project support is outside the framework's scope.
+- Collaboration does not require a shared ChatGPT Project. Participants can use their own private projects with the same authorized shared project storage (for example, a GitHub repository), subject to its access and saving permissions. The saved project records, not cross-project chat memory, remain the source of truth.
+- Once the supported project configuration and approved plugin are in place, start a new conversation and ask “Initialize AI Project Framework.” Follow the normal storage and project setup prompts.
+
+See OpenAI's [Projects in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) and [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes). This configuration requirement applies to ChatGPT Projects, not Codex environments or Claude Projects.
+
 ## Version 0.1.20-candidate-r14 — current ChatGPT/Codex and Claude owner-test plugin candidate
 
 **Candidate only; not stable.** R14 clarifies verified standing routine-save authority across sessions and authorized participants, without granting decision authority or overriding actual platform restrictions. Project format and storage protections are unchanged.
