@@ -1,0 +1,34 @@
+{
+  "platforms": {
+    "chatgpt": {
+      "plugin_archive": "releases/v0.1.20-candidate-r19/ai-framework-chatgpt-plugin-v0.1.20-candidate-r19.zip",
+      "plugin_archive_sha256": "93314ce3aff52d9378c5aa27fb1fa848f5d35a0cefc86d348f40dc29dbe4de65",
+      "plugin_name": "ai-project-framework",
+      "plugin_path": "releases/v0.1.20-candidate-r19/plugins/chatgpt",
+      "plugin_version": "0.1.20-candidate-r19",
+      "skill_archive_sha256": "b22f3ad9af5e52e85f020291fa9030d42a7b9b52dfe32dbad3be5d18c0e7f282",
+      "skill_manifest_sha256": "3a42268d6d8298c9f0253ba44cc13f3028376c2e2fd73dde82d2ca4875e049bb",
+      "skill_release_record": "releases/v0.1.20-candidate-r19/ai-framework-chatgpt-v0.1.20-candidate-r19.json",
+      "skill_release_record_sha256": "43c92f8977950b855d14b8d4c50dae780b2f72a9d1e0e95bdcdddd9561e273aa",
+      "skill_root": "skills/ai-project-framework-initialize-resume",
+      "source": "ff9b7b7fc7807088f1ffe43948e9fe91a4144922",
+      "verified_operating_files": 22
+    },
+    "claude": {
+      "plugin_archive": "releases/v0.1.20-candidate-r19/ai-framework-claude-plugin-v0.1.20-candidate-r19.zip",
+      "plugin_archive_sha256": "86fc5601449d8d6c1326ec32bcd814a5b34b544ceeb94a631884975f7033bba4",
+      "plugin_name": "ai-project-framework",
+      "plugin_path": "releases/v0.1.20-candidate-r19/plugins/claude",
+      "plugin_version": "0.1.20-candidate-r19",
+      "skill_archive_sha256": "a97e4fc259a2bf0a62eca69f740b28298cfcf7f1a66bb7132d77756eaaccdf39",
+      "skill_manifest_sha256": "914a8bba7b88afbdcc792e5b5cb18b118b0f22d3cbf7c2606554af30bca84626",
+      "skill_release_record": "releases/v0.1.20-candidate-r19/ai-framework-claude-v0.1.20-candidate-r19.json",
+      "skill_release_record_sha256": "8f01e4b9a9582d4be494f73042c59a2185614dec0fe0ff5090fdeb313c349791",
+      "skill_root": "skills/ai-project-framework",
+      "source": "ff9b7b7fc7807088f1ffe43948e9fe91a4144922",
+      "verified_operating_files": 22
+    }
+  },
+  "status": "candidate",
+  "version": "v0.1.20-candidate-r19"
+}
