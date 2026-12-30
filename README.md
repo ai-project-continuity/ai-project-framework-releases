@@ -30,7 +30,20 @@ For ChatGPT Projects, create a private (unshared) project and choose **Default m
 
 See OpenAI's [Projects in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) and [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes). This configuration requirement applies to ChatGPT Projects, not Codex environments or Claude Projects.
 
-## Version 0.1.20-candidate-r17 — current ChatGPT/Codex and Claude owner-test plugin candidate
+## Version 0.1.20-candidate-r18 — current ChatGPT/Codex and Claude owner-test plugin candidate
+
+**Candidate only; not stable.** R18 places the mandatory installed-release verification gate before ChatGPT/Codex substantive project recovery. Existing verification mechanisms and shared procedures are unchanged; the Claude package has no behavioral change. Project format 1 remains supported.
+
+| Platform | Plugin package | Verification record |
+|---|---|---|
+| ChatGPT/Codex | [Plugin ZIP](releases/v0.1.20-candidate-r18/ai-framework-chatgpt-plugin-v0.1.20-candidate-r18.zip) | [JSON](releases/v0.1.20-candidate-r18/ai-framework-chatgpt-v0.1.20-candidate-r18.json) |
+| Claude | [Plugin ZIP](releases/v0.1.20-candidate-r18/ai-framework-claude-plugin-v0.1.20-candidate-r18.zip) | [JSON](releases/v0.1.20-candidate-r18/ai-framework-claude-v0.1.20-candidate-r18.json) |
+
+[Release notes and limitations](releases/v0.1.20-candidate-r18/RELEASE.md) · [Plugin-to-skill verification mapping](releases/v0.1.20-candidate-r18/PLUGIN-RECORDS.json)
+
+Both marketplaces point to R18. Targeted live regression acceptance remains pending; no stable promotion.
+
+## Version 0.1.20-candidate-r17 — previous ChatGPT/Codex and Claude owner-test plugin candidate
 
 **Candidate only; not stable.** R17 makes continuing routine saving approval explicitly cover the owner and authorized project collaborators when approved, and generates the exact project instructions using a verified five-field template renderer. Native Codex/Claude Code configuration, existing project authority, storage adapters and format 1 remain unchanged.
 
@@ -41,7 +54,7 @@ See OpenAI's [Projects in ChatGPT](https://help.openai.com/en/articles/10169521-
 
 [Release notes and limitations](releases/v0.1.20-candidate-r17/RELEASE.md) · [Plugin-to-skill verification mapping](releases/v0.1.20-candidate-r17/PLUGIN-RECORDS.json)
 
-Both marketplaces point to R17. Live R17 acceptance remains pending; no stable promotion.
+R17 Claude Project setup and ChatGPT collaborator acceptance passed. Codex recovered the correct project but skipped installed-release verification; remaining Claude Code check pending. R18 supersedes this candidate; no stable promotion.
 
 ## Version 0.1.20-candidate-r16 — previous ChatGPT/Codex and Claude owner-test plugin candidate
 

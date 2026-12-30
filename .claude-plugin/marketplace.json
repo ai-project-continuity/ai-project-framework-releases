@@ -9,8 +9,8 @@
       "description": "Turn disconnected AI conversations into continuous, organized project work.\n\nThe AI Project Framework preserves your objectives, requirements, decisions, research, and progress in your own project storage. Resume where you left off without relying on conversation history or repeatedly explaining your project.\n\nDesigned for technical, business, and research initiatives across AI platforms, the framework keeps your knowledge portable, your decisions traceable, and you in control.",
       "displayName": "AI Project Framework",
       "name": "ai-project-framework",
-      "source": "./releases/v0.1.20-candidate-r17/plugins/claude",
-      "version": "0.1.20-candidate-r17"
+      "source": "./releases/v0.1.20-candidate-r18/plugins/claude",
+      "version": "0.1.20-candidate-r18"
     }
   ]
 }
