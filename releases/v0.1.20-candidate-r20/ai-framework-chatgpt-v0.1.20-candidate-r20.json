@@ -1,0 +1,12 @@
+{
+  "archive_sha256": "0e47532e96703ed7339339673139635c42b6d4ec9921387217633e0894dd7767",
+  "harness": "chatgpt",
+  "manifest_sha256": "5831b9b52b24fd7aaa3be4c112b0e1e586d0285602257667011d2471bdf45885",
+  "source": "6e27725ea21eecb68ec7012d56c8e68cd02b4559",
+  "storage": "github-m365",
+  "supported_predecessors": [],
+  "supported_project_format_versions": [
+    1
+  ],
+  "version": "v0.1.20-candidate-r20"
+}
